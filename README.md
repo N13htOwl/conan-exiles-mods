@@ -1,3 +1,5 @@
+<p align="center"><img src="images/owl-logo.png" width="180" alt="NightOwl logo"></p>
+
 # NightOwl's Mods for Conan Exiles Enhanced 🦉
 
 Five mods for Conan Exiles Enhanced, made by N13htOwl: tools for server owners, gear, bunkers and furniture. All free on the Steam Workshop.
