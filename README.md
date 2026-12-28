@@ -88,6 +88,10 @@ Is it an upgrade? Know before you craft.
 2. Playing on a server? The server needs the same mods, in the same order.
 3. Back up your save before you add or remove mods.
 
+### Downloading the files by hand
+
+The `.pak` file of each mod is on the [Releases](../../releases) page. Use the Steam Workshop if you can: Steam keeps the mods up to date, and a file from here does not update by itself. Everyone on a server needs the same version as the server.
+
 The mods work on their own or together. Some Owl Admin extras, such as the Cute and Fluffy pet, need the Arsenal.
 
 ## Found a bug or have an idea?
