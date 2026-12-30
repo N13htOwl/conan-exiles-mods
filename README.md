@@ -21,6 +21,7 @@ Run your server from one password-protected panel, with no console commands and 
 - **Admins** (Shift+O): manage players, spawn items, read a live server log, build kits, set warps, place merchants, run chat channels and more.
 - **Moderators**: a rank for people you trust, without giving them everything.
 - **Players** (Shift+T): transmog outfits, trading, travel, a minimap, bug reports and your server's rules.
+- **Bug board**: sort player reports by status and priority, and write back. Players can follow their own.
 - Pick your menu colour: Red, Dark blue, Green, Purple or Gold.
 
 **[Get Owl Admin](https://steamcommunity.com/sharedfiles/filedetails/?id=3828691613)**
