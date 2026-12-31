@@ -22,7 +22,8 @@ Run your server from one password-protected panel, with no console commands and 
 - **Moderators**: a rank for people you trust, without giving them everything.
 - **Players** (Shift+T): transmog outfits, trading, travel, a minimap, bug reports and your server's rules.
 - **Bug board**: sort player reports by status and priority, and write back. Players can follow their own.
-- Pick your menu colour: Red, Dark blue, Green, Purple or Gold.
+- **The Night Owl look**: a golden frame with wings, lanterns and owls, in 14 colours or one you mix yourself. Prefer it plain? Pick Classic.
+- **Your stats on screen**: level, health, stamina, food, water and XP, with `/show stats` and `/show xp`.
 
 **[Get Owl Admin](https://steamcommunity.com/sharedfiles/filedetails/?id=3828691613)**
 <br clear="right">
