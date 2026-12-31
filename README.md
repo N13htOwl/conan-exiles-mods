@@ -34,7 +34,8 @@ Run your server from one password-protected panel, with no console commands and 
 
 Original weapons and armor, with the crafting to go with them.
 
-- **Elemental staffs** (new in 1.14): the Fire Staff throws fireballs, and the Lightning Staff throws bolts and calls lightning from the sky.
+- **New in 1.14.1:** the Owl Mask's eyes glow, amber by day and red at night.
+- **Elemental staffs**: the Fire Staff throws fireballs, and the Lightning Staff throws bolts and calls lightning from the sky.
 - **The Deepforge**: a forge with its own weapons, heavy plate and brews.
 - **Weapon sets**: serpent bows, and shadow, storm, frost, ember and radiant weapons.
 - **Armor sets**: from the light Night Owl set to the heavy Abyssal Plating.
