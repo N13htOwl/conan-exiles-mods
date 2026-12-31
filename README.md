@@ -1,4 +1,4 @@
-<p align="center"><img src="images/owl-logo.png" width="180" alt="NightOwl logo"></p>
+<p align="center"><img src="images/nightowl-emblem.png" width="420" alt="NightOwl logo"></p>
 
 # NightOwl's Mods for Conan Exiles Enhanced 🦉
 
