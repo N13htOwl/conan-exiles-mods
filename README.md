@@ -23,6 +23,7 @@ Run your server from one password-protected panel, with no console commands and 
 - **Players** (Shift+T): transmog outfits, trading, travel, a minimap, bug reports and your server's rules.
 - **Bug board**: sort player reports by status and priority, and write back. Players can follow their own.
 - **Quick Fixes** (new in 2.10): open a report and help the player right there. Teleport, heal, feed, or give XP, points or an item. Full admins only.
+- **Forgot your password?** (new in 2.10.1): a Conan admin can reset it right on the login page.
 - **The Night Owl look**: a golden frame with wings, lanterns and owls, in 14 colours or one you mix yourself. Prefer it plain? Pick Classic.
 - **Your stats on screen**: level, health, stamina, food, water and XP, with `/show stats` and `/show xp`.
 - **A shoulder owl** for admins, and she can sleep: `/hide owl` and `/show owl`.
