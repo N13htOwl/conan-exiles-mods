@@ -58,7 +58,7 @@ Place the hatch on open land, open it, and go down into a lamp-lit stone hall de
 - **Nine layouts**, from a small first bunker to three great halls stacked on top of each other.
 - **Build your own rooms** with walls, doors, archways, pillars, platforms and stairs that snap into place.
 - **Lamps and cells** to fit it out.
-- **New in 1.7.2:** doors on the lower floors go where you place them.
+- **New in 1.7.3:** glass jars and flasks show in the halls, just like above ground.
 - Stone steps, so the hatch sits properly on a slope.
 
 **[Get NightOwl's Bunkers](https://steamcommunity.com/sharedfiles/filedetails/?id=3850466949)**
